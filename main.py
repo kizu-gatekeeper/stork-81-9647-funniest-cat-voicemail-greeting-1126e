@@ -7,7 +7,7 @@ MAKEFUN_OUTPUT_DIR.
 
 import os
 
-ENTRY = "You\u2019ve reached the cat. I\u2019m asleep on your keyboard, so leave a message I\u2019ll ignore in a language I don\u2019t speak."
+ENTRY = "You\u2019ve reached the cat. I\u2019m asleep on your keyboard, so leave a message I\u2019ll ignore in a language I don\u2019t speak. Meow."
 
 def main():
     out_dir = os.environ.get("MAKEFUN_OUTPUT_DIR", "/tmp/out")
